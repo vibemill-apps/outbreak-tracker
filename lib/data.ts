@@ -80,3 +80,4 @@ export const news = [
     date: 'May 5, 2026',
   },
 ];
+// good enough
