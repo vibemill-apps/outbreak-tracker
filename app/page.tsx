@@ -12,7 +12,7 @@ export default function Home() {
   );
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100 font-sans">
+    <main className="min-h-screen bg-slate-850 text-slate-100 font-sans">
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-rose-950 via-slate-900 to-amber-950 px-6 py-16 md:py-24">
         <div className="mx-auto max-w-6xl">
